@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EthioCoffee GeoExplorer | Coffee Regions</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-mug-hot"></i> EthioCoffee
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="regions.html">Coffee Regions map</a>
+                <a href="culture.html">Coffee Culture</a>
+                <a href="guide.html">Tourism Guide</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- GIS Map Section -->
+        <section class="gis-container" style="padding: 0;">
+            <!-- Sidebar for dynamic region cards -->
+            <aside class="sidebar">
+                <h2>Explore Regions</h2>
+                <div id="regionList" class="region-list">
+                    <!-- Cards will be dynamically injected here by Javascript -->
+                </div>
+            </aside>
+            
+            <!-- Leaflet Map Container -->
+            <div id="map"></div>
+        </section>
+    </main>
+
+    <!-- Scripts -->
+    <!-- Leaflet JS via CDN -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    
+    <!-- Custom Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/map.js"></script>
+</body>
+</html>
